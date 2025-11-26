@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Shooter - Sebastian (d21)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="hud">
+            <div>Level: <span id="level-display">1</span>/10</div>
+            <div>Time: <span id="time-display">0</span>s</div>
+            <div>Score: <span id="score-display">0</span> / <span id="target-display">0</span></div>
+        </div>
+
+        <div class="watermark">
+            Game Created by<br>Sebastian (d21)
+        </div>
+
+        <div id="game-area"></div>
+
+        <div id="start-screen" class="overlay">
+            <h1>Alien Defender</h1>
+            <p>Shoot the green aliens before time runs out!</p>
+            <button onclick="startGame()">Start Game</button>
+        </div>
+
+        <div id="game-over-screen" class="overlay hidden">
+            <h1 id="game-over-title">Game Over</h1>
+            <p id="game-over-message"></p>
+            <button onclick="startGame()">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
